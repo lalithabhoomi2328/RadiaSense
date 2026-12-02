@@ -1,0 +1,12 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+Pillow
+scikit-learn
+matplotlib
+seaborn
+opencv-python-headless
+streamlit
+grad-cam
+tqdm
