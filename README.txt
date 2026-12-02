@@ -1,1 +1,1 @@
-Put extracted Brain Tumor MRI dataset here with Training/ and Testing/ folders. See README.md.
+Put NIH ChestXray14 images in images/ and Data_Entry_2017.csv here. See README.md.
